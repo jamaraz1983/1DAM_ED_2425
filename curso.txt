@@ -1,0 +1,3 @@
+alumnos
+profesor
+director
